@@ -1,0 +1,7 @@
+mini_chess_console
+mini_chess_gui
+*.o
+*.obj
+build/
+.vscode/
+.DS_Store
